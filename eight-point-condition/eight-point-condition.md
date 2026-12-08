@@ -1,6 +1,6 @@
 # An eight-point condition for the contracting hypothesis of “VP ≠ VNP over every field”
 
-Daniel Norton
+Daniel A. Norton
 
 8 December 2026. Not refereed.
 
