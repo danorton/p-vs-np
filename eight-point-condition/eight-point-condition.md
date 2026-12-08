@@ -40,4 +40,4 @@ If K is not contracting, Steps 1 to 7 of the proof of [[A](#ref-a), Theorem D.2]
 - <a name="ref-sz"></a>**[Sz]** S. Szeider, “Combining Anthropic’s proof of VP ≠ VNP with OpenAI’s spectral flats: the flat case holds, and the lower bound is quantified”, 28 November 2026. https://doi.org/10.5281/zenodo.24630107
 - <a name="ref-z"></a>**[Z]** H. Zhou, “Asymptotic Spectral Geometry and the Complexity of Tensors”, arXiv:2611.38525. https://arxiv.org/abs/2611.38525
 
-<sub>published 2026-12-08 20:44Z</sub>
+<sub>published 2026-12-08 20:56Z</sub>
