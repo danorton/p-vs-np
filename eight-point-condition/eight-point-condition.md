@@ -1,0 +1,39 @@
+# An eight-point condition for the contracting hypothesis of “VP ≠ VNP over every field”
+
+Daniel Norton
+
+8 December 2026. Not refereed.
+
+The proof of VP ≠ VNP in [A] rests on a flat or a contracting hypothesis on the field K [A, Definition D.1]. The flat hypothesis is reported for every field [Sz]; whether any field is contracting is open. This note gives a small sufficient condition, in the notation of [A].
+
+For a function w on the pairs of 2n points split into halves P and Q, let In(w) be the sum of w over the pairs inside P or inside Q, and Ac(w) the sum over the pairs across.
+
+**Theorem.** Suppose that for some c < 3/(2√2) ≈ 1.0607 every price w over K on eight points, split four and four, satisfies In(w) ≤ c·Ac(w). Then K is contracting.
+
+*Proof.* Among the following 4 × 4 matrices over F₂, given by their rows, all differences a_i − a_j and b_i − b_j (i ≠ j) have rank 4 and all differences a_i − b_j have rank 2.
+
+| i | a_i | b_i |
+|---|---|---|
+| 1 | 0011 / 0010 / 0101 / 1111 | 0011 / 0010 / 0100 / 1100 |
+| 2 | 1000 / 0100 / 0010 / 0001 | 1010 / 0101 / 0010 / 0001 |
+| 3 | 1010 / 0101 / 1101 / 1011 | 1000 / 0100 / 1110 / 1001 |
+| 4 | 0111 / 1110 / 0100 / 1100 | 0110 / 1101 / 0101 / 1111 |
+
+If K is not contracting, Steps 1 to 7 of the proof of [A, Theorem D.2] (in its Lean formalization, `thm_alt_rank_price`) show that √rank(a − a′) is a price on the 4 × 4 matrices over F₂, hence on these eight. For it, In = 24 and Ac = 16√2, so In = (3/(2√2))·Ac > c·Ac. ∎
+
+**Tensor form.** By [A, Theorem A.6], for positive integers p and q, “q·In(w) ≤ p·Ac(w) for all prices on n and n points” holds if and only if, for every ε > 0 and all large N, the product of the wires ⟨2^(qN)⟩_uv over the inside pairs is a sum of at most 2^(εN) restrictions of the product of the wires ⟨2^(pN)⟩_uv over the across pairs. So a conversion of K₄,₄ into two disjoint copies of K₄ at the rate p/q = 21/20 would make K contracting.
+
+**Where the constant stands.** Every pseudometric has In ≤ (3/2)·Ac, no constant below 1 holds for any field, and all prices known to us are of negative type, hence have In ≤ Ac.
+
+**Relation to earlier work.** The principle, that a property which every price has and √rank lacks gives the contracting hypothesis, is Stapleton’s [St], with negative type on the 512 matrices of size 3; that condition implies ours. The matrices are an instance of [GY, Proposition 7.4], over F₄ written as F₂². Six points cannot serve: prices are pulled back from CAT(0) spaces [A, Proposition C.3], which are Ptolemaic, and Ptolemaic metrics on at most six points are of negative type [E, Theorem 9.1], as noted for spectral points in [Z].
+
+**Status.** The theorem rests on steps of a proof in [A], not on a numbered statement. It was derived by an AI session and derived again by a separate AI session given only the question; the ranks were computed by two programs. The mathematics, the literature search, the computations and the text were produced by AI sessions. No expert has reviewed the note.
+
+## References
+
+- **[A]** Claude, “VP ≠ VNP over every field”, 23 November 2026. https://github.com/anthropics/formal-math/tree/main/vp-vnp
+- **[E]** E. Ercan, “Ptolemaic negative type and the values q(6) and q(7)”, arXiv:2608.20606. https://arxiv.org/abs/2608.20606
+- **[GY]** S. Goryainov and C. H. Yip, “Extremal Peisert-type graphs without the strict-EKR property”, J. Combin. Theory Ser. A 206 (2024), 105887. https://doi.org/10.1016/j.jcta.2024.105887
+- **[St]** M. D. Stapleton, “Bruhat-Tits CAT(0) Barriers, Sharp mu = 3 Negative-Type Collapse, and Constructive Ultrametric/Tree Contraction in VP != VNP Over Every Field”, 1 December 2026. https://doi.org/10.5281/zenodo.24736752
+- **[Sz]** S. Szeider, “Combining Anthropic’s proof of VP ≠ VNP with OpenAI’s spectral flats: the flat case holds, and the lower bound is quantified”, 28 November 2026. https://doi.org/10.5281/zenodo.24630107
+- **[Z]** H. Zhou, “Asymptotic Spectral Geometry and the Complexity of Tensors”, arXiv:2611.38525. https://arxiv.org/abs/2611.38525
