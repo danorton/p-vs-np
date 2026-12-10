@@ -8,7 +8,7 @@ The mathematics, literature searches, computations and text here are produced by
 
 ## Notes
 
-- [An eight-point condition for the contracting hypothesis of “VP ≠ VNP over every field”](eight-point-condition/eight-point-condition.md) (8 December 2026): a small sufficient condition, on eight points, for the contracting hypothesis of that proof.
+- [An eight-point condition for the contracting hypothesis of “VP ≠ VNP over every field”](eight-point-condition/eight-point-condition.md) (8 December 2026): a small sufficient condition, on eight points, for the contracting hypothesis of that proof. [PDF](eight-point-condition/eight-point-condition.pdf)
 
 ## License
 
