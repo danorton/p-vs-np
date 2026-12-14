@@ -10,7 +10,7 @@ The mathematics, literature searches, computations and text here are produced by
 
 ## Notes
 
-- [Five- and eight-point conditions for the contracting hypothesis of “VP ≠ VNP over every field”](eight-point-condition/eight-point-condition.md) (8 December 2026; revised 14 December 2026): small sufficient conditions, on five and on eight points, for the contracting hypothesis of that proof. [[PDF](eight-point-condition/eight-point-condition.pdf)]
+- [Small sufficient conditions for the contracting hypothesis of “VP ≠ VNP over every field”](contracting-conditions/contracting-conditions.md) (8 December 2026; revised 14 December 2026): conditions on prices over five to eight points that make a field contracting in the sense of that proof. [[PDF](contracting-conditions/contracting-conditions.pdf)] Earlier titles: [“Five- and eight-point conditions …”](https://github.com/danorton/p-vs-np/blob/eight-point-condition-2026-12-14/eight-point-condition/eight-point-condition.md) (14 December 2026); [“An eight-point condition …”](https://github.com/danorton/p-vs-np/blob/eight-point-condition-2026-12-11-2/eight-point-condition/eight-point-condition.md) (8–11 December 2026).
 
 ## License
 
