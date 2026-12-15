@@ -6,11 +6,16 @@ Notes and other material from my study of the P vs NP problem and related questi
 
 ## How this material is made
 
-I use AI tools in this work. No expert has reviewed any of it unless a note says so, and none of it is peer reviewed.
+I use AI tools in this work. Unless a note indicates otherwise, no expert has reviewed any of the work here and none of it is peer reviewed.
 
 ## Notes
 
-- [Small sufficient conditions for the contracting hypothesis of “VP ≠ VNP over every field”](contracting-conditions/contracting-conditions.md) (8 December 2026; revised 14 December 2026): conditions on prices over five to eight points that make a field contracting in the sense of that proof. [[PDF](contracting-conditions/contracting-conditions.pdf)] Earlier titles: [“Five- and eight-point conditions …”](https://github.com/danorton/p-vs-np/blob/eight-point-condition-2026-12-14/eight-point-condition/eight-point-condition.md) (14 December 2026); [“An eight-point condition …”](https://github.com/danorton/p-vs-np/blob/eight-point-condition-2026-12-11-2/eight-point-condition/eight-point-condition.md) (8–11 December 2026).
+- [Small sufficient conditions for the contracting hypothesis of “VP ≠ VNP over every field”](contracting-conditions/contracting-conditions.md) (14 December 2026): conditions on prices over five to eight points that make a field contracting in the sense of that proof. [[PDF](contracting-conditions/contracting-conditions.pdf)]
+
+  Earlier notes:
+
+  - [“Five- and eight-point conditions …”](https://github.com/danorton/p-vs-np/blob/eight-point-condition-2026-12-14/eight-point-condition/eight-point-condition.md) (14 December 2026)
+  - [“An eight-point condition …”](https://github.com/danorton/p-vs-np/blob/eight-point-condition-2026-12-11-2/eight-point-condition/eight-point-condition.md) (8–11 December 2026)
 
 ## License
 

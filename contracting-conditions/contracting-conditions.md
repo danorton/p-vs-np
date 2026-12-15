@@ -2,7 +2,7 @@
 
 Daniel A. Norton
 
-8 December 2026; revised 14 December 2026. Not peer reviewed.
+14 December 2026. Not peer reviewed.
 
 The proof of VP ≠ VNP in [[A](#ref-a)] rests on a flat or a contracting hypothesis on the field K [[A](#ref-a), Definition D.1]. The flat hypothesis is reported for every field [[Sz](#ref-sz)]; whether any field is contracting is open. This note gives small sufficient conditions, in the notation of [[A](#ref-a)].
 
@@ -56,4 +56,4 @@ The bounds used here are the distances of the extremal configuration of [[P](#re
 
 <sub>© 2026 Daniel A. Norton. Except where otherwise noted, this work is licensed under the Creative Commons Attribution 4.0 International License (CC BY 4.0), https://creativecommons.org/licenses/by/4.0/. Quotations and other material from the cited sources are not covered by this license and remain under their owners’ terms.</sub>
 
-<sub>published 2026-12-15 02:59Z · this revision: [contracting-conditions-2026-12-14-2](https://github.com/danorton/p-vs-np/blob/contracting-conditions-2026-12-14-2/contracting-conditions/contracting-conditions.md) · previous revision: [contracting-conditions-2026-12-14](https://github.com/danorton/p-vs-np/blob/contracting-conditions-2026-12-14/contracting-conditions/contracting-conditions.md) · https://github.com/danorton/p-vs-np</sub>
+<sub>published 2026-12-15 03:45Z · this revision: [contracting-conditions-2026-12-14-3](https://github.com/danorton/p-vs-np/blob/contracting-conditions-2026-12-14-3/contracting-conditions/contracting-conditions.md) · previous revision: [contracting-conditions-2026-12-14-2](https://github.com/danorton/p-vs-np/blob/contracting-conditions-2026-12-14-2/contracting-conditions/contracting-conditions.md) · https://github.com/danorton/p-vs-np</sub>
