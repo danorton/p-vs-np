@@ -1,6 +1,6 @@
 # P vs NP
 
-Daniel A. Norton
+Daniel A. Norton <a href="https://orcid.org/0009-0001-3873-6262"><img src="https://raw.githubusercontent.com/danorton/p-vs-np/main/assets/orcid-id-icon.svg" width="16" height="16" alt="ORCID"></a>
 
 Notes and other material from my study of the P vs NP problem and related questions in complexity theory.
 
@@ -19,4 +19,4 @@ I use AI tools in this work. Unless a note indicates otherwise, no expert has re
 
 ## License
 
-© 2026 Daniel A. Norton. Except where otherwise noted, the material in this repository is licensed under the Creative Commons Attribution 4.0 International License (CC BY 4.0), https://creativecommons.org/licenses/by/4.0/; see [LICENSE](LICENSE). Quotations and other material from the cited sources are not covered by this license and remain under their owners’ terms.
+© 2026 Daniel A. Norton. Except where otherwise noted, the material in this repository is licensed under the Creative Commons Attribution 4.0 International License (CC BY 4.0), https://creativecommons.org/licenses/by/4.0/; see [LICENSE](LICENSE). Quotations and other material from the cited sources are not covered by this license and remain under their owners’ terms. The ORCID icon ([assets/orcid-id-icon.svg](assets/orcid-id-icon.svg)) belongs to ORCID, Inc. and is not covered by this license.

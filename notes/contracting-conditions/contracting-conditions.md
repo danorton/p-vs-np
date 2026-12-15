@@ -1,6 +1,6 @@
 # Small sufficient conditions for the contracting hypothesis of “VP ≠ VNP over every field”
 
-Daniel A. Norton
+Daniel A. Norton <a href="https://orcid.org/0009-0001-3873-6262"><img src="https://raw.githubusercontent.com/danorton/p-vs-np/main/assets/orcid-id-icon.svg" width="16" height="16" alt="ORCID"></a>
 
 14 December 2026; revised 15 December 2026. Not peer reviewed.
 
@@ -68,6 +68,6 @@ For k = 2, 3, 4 the constant of Theorem 4 is √34/5 ≈ 1.1662 (nine points, fi
 - <a name="ref-sz"></a>**[Sz]** S. Szeider, “Combining Anthropic’s proof of VP ≠ VNP with OpenAI’s spectral flats: the flat case holds, and the lower bound is quantified”, 28 November 2026. https://doi.org/10.5281/zenodo.24630107
 - <a name="ref-z"></a>**[Z]** H. Zhou, “Asymptotic Spectral Geometry and the Complexity of Tensors”, arXiv:2611.38525. https://arxiv.org/abs/2611.38525
 
-<sub>© 2026 Daniel A. Norton. Except where otherwise noted, this work is licensed under the Creative Commons Attribution 4.0 International License (CC BY 4.0), https://creativecommons.org/licenses/by/4.0/. Quotations and other material from the cited sources are not covered by this license and remain under their owners’ terms.</sub>
+<sub>© 2026 Daniel A. Norton. Except where otherwise noted, this work is licensed under the Creative Commons Attribution 4.0 International License (CC BY 4.0), https://creativecommons.org/licenses/by/4.0/. Quotations and other material from the cited sources are not covered by this license and remain under their owners’ terms. The ORCID icon belongs to ORCID, Inc. and is not covered by this license.</sub>
 
-<sub>published 2026-12-15 18:40Z · this revision: [contracting-conditions-2026-12-15](https://github.com/danorton/p-vs-np/blob/contracting-conditions-2026-12-15/notes/contracting-conditions/contracting-conditions.md) · previous revision: [contracting-conditions-2026-12-14-3](https://github.com/danorton/p-vs-np/blob/contracting-conditions-2026-12-14-3/contracting-conditions/contracting-conditions.md) · https://github.com/danorton/p-vs-np</sub>
+<sub>published 2026-12-15 19:34Z · this revision: [contracting-conditions-2026-12-15-2](https://github.com/danorton/p-vs-np/blob/contracting-conditions-2026-12-15-2/notes/contracting-conditions/contracting-conditions.md) · previous revision: [contracting-conditions-2026-12-14-3](https://github.com/danorton/p-vs-np/blob/contracting-conditions-2026-12-14-3/contracting-conditions/contracting-conditions.md) · https://github.com/danorton/p-vs-np</sub>
