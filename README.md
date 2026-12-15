@@ -10,7 +10,7 @@ I use AI tools in this work. Unless a note indicates otherwise, no expert has re
 
 ## Notes
 
-- [Small sufficient conditions for the contracting hypothesis of “VP ≠ VNP over every field”](contracting-conditions/contracting-conditions.md) (14 December 2026): conditions on prices over five to eight points that make a field contracting in the sense of that proof. [[PDF](contracting-conditions/contracting-conditions.pdf)]
+- [Small sufficient conditions for the contracting hypothesis of “VP ≠ VNP over every field”](notes/contracting-conditions/contracting-conditions.md) (14 December 2026): conditions on prices over five to eight points that make a field contracting in the sense of that proof. [[PDF](notes/contracting-conditions/contracting-conditions.pdf)]
 
   Earlier notes:
 
