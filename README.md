@@ -6,7 +6,7 @@ Notes and other material from my study of the P vs NP problem and related questi
 
 ## How this material is made
 
-The mathematics, literature searches, computations and text here are produced by AI sessions at my direction, with my decisions on scope, claims and wording. Each note says how its results were checked. No expert has reviewed any of it unless a note says so, and nothing here is refereed.
+I use AI tools in this work. No expert has reviewed any of it unless a note says so, and none of it is peer reviewed.
 
 ## Notes
 
