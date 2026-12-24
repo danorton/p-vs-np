@@ -10,7 +10,7 @@ I use AI tools in this work. Unless a note indicates otherwise, no expert has re
 
 ## Notes
 
-- [Small sufficient conditions for the contracting hypothesis of “VP ≠ VNP over every field”](notes/contracting-conditions/contracting-conditions.md) (14 December 2026; revised 16 December 2026): conditions on prices over five to nine points, a family of conditions whose constants approach √2, and a bound on the exponent of matrix multiplication, that make a field contracting in the sense of that proof. [[PDF](notes/contracting-conditions/contracting-conditions.pdf)]
+- [Small sufficient conditions for the contracting hypothesis of “VP ≠ VNP over every field”](notes/contracting-conditions/contracting-conditions.md) (first version 14 December 2026; version 7, 24 December 2026): a family of conditions on prices over five points with an exact limit, which includes a bound on the exponent of matrix multiplication; conditions over six to nine points; and a family of conditions whose constants approach √2. Each makes a field contracting in the sense of that proof. [[PDF](notes/contracting-conditions/contracting-conditions.pdf)]
 
   Earlier notes, superseded by the note above; its status paragraph replaces theirs, and it limits the statement “Six points cannot serve” of the 8–11 December note to conditions of negative type:
 
