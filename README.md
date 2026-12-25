@@ -10,6 +10,8 @@ I use AI tools in this work. Unless a note indicates otherwise, no expert has re
 
 ## Notes
 
+- [A barrier for restrictions of K<sub>2,3</sub> with stabilizer codes at the poles](notes/stabilizer-barrier/stabilizer-barrier.md) (24 December 2026): restrictions of K<sub>2,3</sub> that use a stabilizer code at the two poles, with any maps at the other three sites, cannot reach the elliptic frontier of an open problem posed by whetstone-math, except at its two end points, when the exponent of matrix multiplication exceeds 3/√2, although asymptotic restrictions reach part of that frontier over every field; the note also says how far the barrier extends. [[PDF](notes/stabilizer-barrier/stabilizer-barrier.pdf)]
+
 - [Small sufficient conditions for the contracting hypothesis of “VP ≠ VNP over every field”](notes/contracting-conditions/contracting-conditions.md) (first version 14 December 2026; version 8, 24 December 2026): a family of conditions on prices over five points with an exact limit, which includes a bound on the exponent of matrix multiplication; conditions over six to nine points; and a family of conditions whose constants approach √2. Each makes a field contracting in the sense of that proof. [[PDF](notes/contracting-conditions/contracting-conditions.pdf)]
 
   Earlier notes, superseded by the note above; its status paragraph replaces theirs, and it limits the statement “Six points cannot serve” of the 8–11 December note to conditions of negative type:
